@@ -70,15 +70,15 @@ function checkBusinessHours() {
       if (minsUntil > 60) {
         text.textContent = `Fechado  •  Abre hoje às 18h30`;
       } else if (hU > 0) {
-        text.textContent = `🔴 Fechado  •  Abre em ${hU}h${mU > 0 ? mU + 'min' : ''}`;
+        text.textContent = `Fechado  •  Abre em ${hU}h${mU > 0 ? mU + 'min' : ''}`;
       } else {
-        text.textContent = `🔴 Fechado  •  Abre em ${mU}min`;
+        text.textContent = `Fechado  •  Abre em ${mU}min`;
       }
     } else if (daysUntilOpen === 1) {
       text.textContent = `Fechado  •  Abre amanhã às 18h30`;
     } else {
       const nextDayName = DAY_NAMES[(day + daysUntilOpen) % 7];
-      text.textContent  = `🔴 Fechado  •  Abre ${nextDayName} às 18h30`;
+      text.textContent  = `Fechado  •  Abre ${nextDayName} às 18h30`;
     }
   }
 }
@@ -205,7 +205,7 @@ document.querySelectorAll('.review-card').forEach(card => {
 });
 
 /* ─────────────────────────────────────────
-   CARDÁPIO — DRAG TO SCROLL (sem setas, sem dots)
+   CARDÁPIO — DRAG TO SCROLL
    Remove qualquer seta/dot injetado por versão anterior
    e adiciona scroll por arrastar suave
    ───────────────────────────────────────── */
@@ -213,7 +213,7 @@ document.querySelectorAll('.review-card').forEach(card => {
 // Remove setas e dots que possam ter sido injetados
 document.querySelectorAll('.scroll-btn, .scroll-dots, .scroll-dot').forEach(el => el.remove());
 
-// Desfaz o scroll-wrapper se existir (move os filhos de volta)
+// Desfaz o scroll-wrapper se existir
 document.querySelectorAll('.scroll-wrapper').forEach(wrapper => {
   const row = wrapper.querySelector('.products-scroll');
   if (row) wrapper.parentNode.insertBefore(row, wrapper);

@@ -1,69 +1,46 @@
-# 🍔 Seu Frango Lanches
+# Seu Frango Lanches
 
-Landing page moderna e responsiva para uma lanchonete, com foco em conversão de clientes e apresentação dos produtos.
+Landing page responsiva de uma lanchonete em Leme (SP), feita para apresentar o cardápio e facilitar os pedidos.
 
----
+## Sobre o projeto
 
-## 🚀 Sobre o projeto
+Criei este site para ajudar a divulgar o comércio dos meus pais. A página reúne o cardápio, os diferenciais, as avaliações de clientes, a localização e os canais de contato.
 
-O **Seu Frango Lanches** é uma landing page desenvolvida para divulgar uma lanchonete, destacando:
+## Funcionalidades
 
-* Cardápio de produtos (hambúrgueres, hot dogs e bebidas)
-* Avaliações de clientes
-* Localização
-* Contato rápido (WhatsApp, Instagram, iFood e telefone)
+- Layout responsivo para computador, tablet e celular
+- Tema claro e escuro automático, com opção de troca manual
+- Status de aberto ou fechado conforme o horário
+- Cardápio com rolagem por arraste
+- Destaque da seção atual no menu
+- Mapa do Google integrado
+- Pedidos e contato por WhatsApp, pedido online, iFood, Instagram e telefone
 
-O objetivo principal é **facilitar o contato com o cliente**.
+## Tecnologias
 
----
+- HTML5
+- CSS3, com variáveis para os temas
+- JavaScript puro
+- Google Fonts
 
-## 🛠️ Tecnologias utilizadas
+## Como executar
 
-* HTML5
-* CSS3 (com design responsivo)
-* JavaScript (interações e funcionalidades)
-* Google Fonts
+Não há instalação nem etapa de build. Baixe o projeto e abra o arquivo `index.html` no navegador. A internet é necessária para carregar as fontes e o mapa.
 
----
+## Estrutura
 
-## ✨ Funcionalidades
+```text
+.
+├── index.html       # Conteúdo da página
+├── src/
+│   ├── style.css    # Estilos e temas
+│   └── script.js    # Interações e status de funcionamento
+├── img/             # Fotos dos produtos e ícone
+├── logo.png         # Logo para o tema claro
+├── logo-dark.png    # Logo para o tema escuro
+└── robots.txt
+```
 
-* 📱 Layout totalmente responsivo (mobile-first)
-* ⏱️ Status dinâmico (aberto/fechado em tempo real)
-* 🎯 Botões de contato direto:
+## Licença e uso
 
-  * WhatsApp
-  * Instagram
-  * iFood
-  * Telefone
-* 🎨 Animações suaves (fade-in, hover, microinterações)
-* 🧲 Efeito de arrastar no cardápio (drag to scroll)
-* 🧠 Destaque automático de seções no menu
-* 📍 Integração com Google Maps
-
----
-
-## 📞 Contato integrado
-
-O projeto possui botões diretos para:
-
-* WhatsApp (pedido rápido)
-* Instagram (divulgação)
-* iFood (plataforma de delivery)
-* Telefone (ligação direta no celular)
-
----
-
-## 🎯 Objetivo
-
-Criar uma experiência visual atrativa e intuitiva para:
-
-* Aumentar conversões
-* Melhorar a experiência do usuário
-* Facilitar pedidos
-
----
-
-## 📄 Licença
-
-Este projeto foi uma forma de ajudar na divulgação do comercio dos meus pais, tive a autorização deles para deixar o projeto público
+Projeto publicado com autorização dos proprietários do negócio. A marca, a logo e as informações comerciais pertencem ao Seu Frango Lanches.
